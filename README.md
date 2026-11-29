@@ -5,6 +5,16 @@ Built with [ProperDocs](https://properdocs.org/)<br/>
 Inspired by [NorthstarDocs](https://github.com/R2Northstar/NorthstarDocs)
 
 
+## Licensing
+ * code (`db/` & `generate/`) is `GLP2+`
+ * prose (`docs/`) is `CC BY SA 4.0`
+ * artwork (`.svg`) is `CC BY SA 4.0`
+ * copyright / fair use applies to citations
+   - including `.bsp` data used in examples
+
+> TODO: site footer with license & no-ai statement
+
+
 ## Offline Testing
 
 ```sh
