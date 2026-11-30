@@ -1,7 +1,7 @@
 # Game Engines
 
 
- *Almost*[^g3d] all of the engines `bsp_tool` supports are descended from the [Quake Engine](quake/index.md).
+ *Almost*[^g3d] all of the engines `bsp_tool` supports are descended from the [Quake Engine](Quake/index.md).
 
 It's surprisingly difficult to find consistent names for the various game engines.
 Definitions given here *will* conflict with other sources.
