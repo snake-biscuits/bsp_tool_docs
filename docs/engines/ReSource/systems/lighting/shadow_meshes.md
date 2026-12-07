@@ -18,3 +18,8 @@ ShadowMesh -> ShadowMeshIndex -> ShadowMeshOpaqueVertex
 ```
 
 > NOTE: `MaterialSort` is likely indexed to get alpha masks
+
+
+## Branch Changes
+### Titanfall 2
+> TODO: Shadow Environments
