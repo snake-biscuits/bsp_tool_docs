@@ -4,6 +4,7 @@ repo_url: https://github.com/snake-biscuits/bsp_tool
 
 theme:
   name: materialx
+  topbar_style: primary
   palette:
     scheme: slate
     primary: orange
