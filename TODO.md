@@ -80,3 +80,29 @@ generate `.csv` tables from `db` for:
    - [ ] good writing reference
    - [ ] cite external sources (Twitter, VDC, GDC etc.)
    - [ ] screenshots & video
+
+## 2026-12
+ - [ ] re-style ReSource Engine system stubs
+   * branches "infobox"
+   * custom admonitions: stub & todo (construction emoji)
+   * abstract
+   * graphs section
+   * subheadings
+   * "See Also"
+ - [ ] Basics
+   - [ ] relocate `bsp_tool` usage `guides/`
+   - [ ] deeper theory glossary (VDC / Wikipedia outlinks)
+     - [ ] Brushwork (Level Editing & Compiler theory)
+     - [ ] Binary Space Partitiong (Half-Spaces & Convex Sets)
+     - [ ] Compiling & Decompiling
+ - [ ] Code
+   - [ ] Branches
+   - [ ] BspClasses
+ - [ ] Engines
+   - [ ] Tools pages
+   - [ ] Props systems (physics & rendering)
+ - [ ] Index Pages
+   * MaterialX navigation sucks
+   * need to automate a bunch of stuff
+   * typst would be a cool SSG, but needs work
+   * WikiText templates would be a lifesaver
