@@ -1,6 +1,6 @@
 # Portal Lumps
 
-Diagrams & notes from the `respawn.titanfall` branch script:
+## Graphs
 
 ```
               /-> Cell
@@ -8,17 +8,23 @@ Diagrams & notes from the `respawn.titanfall` branch script:
 Cell -> Portal -> PortalEdgeReference -> PortalEdge -> PortalVertex
    \         \--> PortalVertexReference -> PortalVertex
     \-> LeafWaterData -> TextureData (water material)
+```
 
+```
 PortalVertexEdge is parallel with PortalVertex
 
 PortalVertexEdge -> PortalEdgeIntersectHeader
                 \-> PortalEdge
+```
 
+```
 PortalEdgeIntersectHeader is parallel w/ PortalEdge
 
 PortalEdgeIntersectHeader -> PortalEdgeIntersectEdge -> PortalEdge
                          \-> PortalEdgeIntersectVertex -> PortalVertex
+```
 
+```
 PortalEdges are pairs of indices into PortalVertex (start / end points)
 Many PortalVertices can fall along the same edge
 PortalVertexEdge & PortalIntersect lumps document these relationships

@@ -10,10 +10,17 @@ branches:
  - respawn.apex_legends52
 ---
 
+
 # Worldlights
 
+## Graphs
 ```
-Worldlights
+          /-> Entities (parent)
+WorldLight -> TextureData
+          \-?> WorldLightParentInfos
 ```
 
-> TODO: show full branch evolution
+
+## Branch Changes
+### Titanfall 2
+ + Added `WorldLightParentInfos`

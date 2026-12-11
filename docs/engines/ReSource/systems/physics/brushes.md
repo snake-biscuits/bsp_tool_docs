@@ -6,8 +6,11 @@ branches:
  - respawn.titanfall2
 ---
 
+
 # Brushes
 
+
+## Graphs
 ```
      /-> BrushSidePlaneOffset -> Plane
 Brush -> BrushSideProperties -> TextureData
@@ -20,6 +23,28 @@ len(BrushSideProperties/TextureVectors) = len(Brushes) * 6 + len(BrushSidePlaneO
 Brush.num_brush_sides (derived) is 6 + Brush.num_plane_offsets
 ```
 
-> TODO: explain brush plane indexing (no axial planes & portal planes)
+## Brushes
 
-> TODO: "see also" links for brushes & brush-based level design
+> TODO: origin-extents + non-axial representation
+
+
+## Brush Sides
+
+> TODO: properties, texture vectors & planes
+
+> BONUS: decompiling
+
+### Plane Indexing
+
+> TODO: brush plane indexing
+
+> no axial planes
+
+> re-using portal planes
+
+
+## See Also
+ * Basics: [Brushes](red-link) <!-- level design tools -->
+ * Quake 2 Engine: [Brushes](red-link)
+ * Source Engine: [Brushes](red-link)
+ * VDC: [Brush](https://developer.valvesoftware.com/wiki/Brush)

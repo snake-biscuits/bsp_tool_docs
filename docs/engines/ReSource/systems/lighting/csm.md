@@ -10,11 +10,17 @@ branches:
  - respawn.apex_legends52
 ---
 
-# Cascading Shadow Maps
 
+# Cascaded Shadow Maps
+
+> TODO: check discussion 176
+
+## Graphs
 ```
 CSMAABBNode -> CSMObjReference -> ??? (starts high, out of ObjRefs range)
            \-> CSMAABBNode
 ```
 
-> TODO: link to vdc page / gdc talk about CSM in CS:GO
+
+## See Also
+ * VDC: [`env_cascade_light`](https://developer.valvesoftware.com/wiki/Env_cascade_light)

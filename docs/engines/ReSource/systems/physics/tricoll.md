@@ -6,9 +6,16 @@ branches:
  - respawn.titanfall2
 ---
 
+
 # TriColl
 
-Triangle Collision for patches, displacements & models converted to `.bsp` geo
+Short for Triangle Collision.
+Used for patches & displacements.
+
+Also models converted to `.bsp` geo (Like Quake 3 Triangle Soups)
+
+
+## Graphs
 
 ```
              /-> TextureData
@@ -22,4 +29,16 @@ TricollHeader -> TricollTriangle -> Vertices
 TricollBevelStarts is parallel w/ TricollTriangles
 ```
 
+## Node Tree
+
+> TODO: royalblue `mp_glitch` screenshots from discord
+
+## Bevels
+
 > TODO: bitcrushing
+
+
+## See Also
+ * Displacements
+ * Static Prop Physics
+ * Id Tech 3: Triangle Soup

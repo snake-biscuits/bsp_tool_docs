@@ -10,7 +10,10 @@ branches:
  - respawn.apex_legends52
 ---
 
+
 # Models
+
+## Graphs
 
 ```
              /-> MaterialSort -> TextureData -> TextureDataStringTable -> TextureDataStringData
@@ -34,3 +37,7 @@ MeshBounds & Mesh are parallel
 ## Branch Changes
 ### Apex Legends & Onwards
 > TODO: TDST deprecated
+
+
+## See Also
+ * Triangle Soup

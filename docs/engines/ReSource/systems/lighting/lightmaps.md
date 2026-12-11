@@ -10,11 +10,16 @@ branches:
  - respawn.apex_legends52
 ---
 
+
 # Lightmaps
+
+> TODO: adapt discussion 89
+
+> TODO: include discussion 122
+
+## Graphs
 
 ```
 LightmapHeader -> LIGHTMAP_DATA_SKY
               \-> LIGHTMAP_DATA_REAL_TIME_LIGHTS
 ```
-
-> TODO: illustrate branch differences

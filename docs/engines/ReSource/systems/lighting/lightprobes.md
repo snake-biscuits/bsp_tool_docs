@@ -10,9 +10,24 @@ branches:
  - respawn.apex_legends52
 ---
 
+
 # Lightprobes
+
+> TODO: check discussion 176
+
+## Graphs
 
 ```
 LightProbeTree -?> LightProbeRef -> LightProbe
 StaticPropLightProbeIndices & StaticProps are parallel
+```
+
+### Titanfall 2
+```
+-?> LightProbeBSPNodes -> ???
+                  \-> LightProbeBspNodes
+
+-?> LightProbeBSPRefIds -?>
+
+-?> LightProbeParentInfos -?>
 ```
