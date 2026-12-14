@@ -17,45 +17,45 @@ Definitions given here *will* conflict with other sources.
     <path d="M 156 41 C 171 41, 166 73, 176 73"/><!-- Quake 2 to Source -->
     <!-- row 0 -->
     <foreignObject x="16" y="0" width="256" height="32">
-      <a class="node engine-genesis3d" href="./genesis3d/">Genesis3D</a>
+      <a class="node engine-genesis3d" href="./Genesis3d/">Genesis3D</a>
     </foreignObject>
     <foreignObject x="176" y="0" width="256" height="32">
-      <a class="node engine-id-tech2" href="./id_tech2/">Id Tech 2</a>
+      <a class="node engine-id-tech2" href="./Id Tech 2/">Id Tech 2</a>
     </foreignObject>
     <!-- row 1 -->
     <path d="M 96 41 L 416 41"/>
     <foreignObject x="96" y="32" width="256" height="32">
-      <a class="node engine-quake2" href="./quake2/">Quake 2</a>
+      <a class="node engine-quake2" href="./Quake 2/">Quake 2</a>
     </foreignObject>
     <foreignObject x="176" y="32" width="256" height="32">
-      <a class="node engine-id-tech3" href="./id_tech3/">Id Tech 3</a>
+      <a class="node engine-id-tech3" href="./Id Tech 3/">Id Tech 3</a>
     </foreignObject>
     <foreignObject x="256" y="32" width="256" height="32">
-      <a class="node engine-iw" href="./iw1/">IW 1.0</a>
+      <a class="node engine-iw" href="./IW 1.0/">IW 1.0</a>
     </foreignObject>
     <foreignObject x="336" y="32" width="256" height="32">
-      <a class="node engine-iw" href="./iw2/">IW 2.0</a>
+      <a class="node engine-iw" href="./IW 2.0/">IW 2.0</a>
     </foreignObject>
     <foreignObject x="416" y="32" width="256" height="32">
-      <a class="node engine-iw" href="./iw3/">IW 3.0</a>
+      <a class="node engine-iw" href="./IW 3.0/">IW 3.0</a>
     </foreignObject>
     <!-- row 2 -->
     <path d="M 56 73 L 256 73"/>
     <foreignObject x="16" y="64" width="256" height="32">
-      <a class="node engine-quake" href="./quake/">Quake</a>
+      <a class="node engine-quake" href="./Quake/">Quake</a>
     </foreignObject>
     <foreignObject x="96" y="64" width="256" height="32">
-      <a class="node engine-goldsrc" href="./goldsrc/">GoldSrc</a>
+      <a class="node engine-goldsrc" href="./GoldSrc/">GoldSrc</a>
     </foreignObject>
     <foreignObject x="176" y="64" width="256" height="32">
-      <a class="node engine-source" href="./source/">Source</a>
+      <a class="node engine-source" href="./Source/">Source</a>
     </foreignObject>
     <foreignObject x="256" y="64" width="256" height="32">
-      <a class="node engine-titanfall" href="./resource/">ReSource</a>
+      <a class="node engine-titanfall" href="./ReSource/">ReSource</a>
     </foreignObject>
     <!-- row 3 -->
     <foreignObject x="96" y="96" width="256" height="32">
-      <a class="node engine-rmq" href="./remake_quake/">ReMakeQuake</a>
+      <a class="node engine-rmq" href="./ReMakeQuake/">ReMakeQuake</a>
     </foreignObject>
   </svg>
 </div>
