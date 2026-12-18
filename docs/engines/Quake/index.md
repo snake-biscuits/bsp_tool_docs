@@ -8,22 +8,22 @@
 <path d="M 24 12 C 76 12, 92 12, 108 12"/>
 <path d="M 24 12 C 76 12, 92 36, 108 36"/>
   <foreignObject x='0' y='0' width='64' height='24'>
-      <a class='node branch-quake' href='https://snake-biscuits.github.io/bsp_tool_docs/branches/id_software/quake/'>quake</a>
+      <a class='node branch-quake' href='../../branches/id_software/quake/'>quake</a>
   </foreignObject>
   <foreignObject x='104' y='0' width='72' height='24'>
-      <a class='node branch-hexen2' href='https://snake-biscuits.github.io/bsp_tool_docs/branches/raven/hexen2/'>hexen2</a>
+      <a class='node branch-hexen2' href='../../branches/raven/hexen2/'>hexen2</a>
   </foreignObject>
   <foreignObject x='104' y='24' width='72' height='24'>
-      <a class='node branch-quake2' href='https://snake-biscuits.github.io/bsp_tool_docs/branches/id_software/quake2/'>quake2</a>
+      <a class='node branch-quake2' href='../../branches/id_software/quake2/'>quake2</a>
   </foreignObject>
   <foreignObject x='104' y='48' width='80' height='24'>
-      <a class='node branch-quake64' href='https://snake-biscuits.github.io/bsp_tool_docs/branches/id_software/quake64/'>quake64</a>
+      <a class='node branch-quake64' href='../../branches/id_software/quake64/'>quake64</a>
   </foreignObject>
   <foreignObject x='104' y='72' width='80' height='24'>
-      <a class='node branch-goldsrc' href='https://snake-biscuits.github.io/bsp_tool_docs/branches/valve/goldsrc/'>goldsrc</a>
+      <a class='node branch-goldsrc' href='../../branches/valve/goldsrc/'>goldsrc</a>
   </foreignObject>
   <foreignObject x='104' y='96' width='152' height='24'>
-      <a class='node branch-remake-quake-old' href='https://snake-biscuits.github.io/bsp_tool_docs/branches/id_software/remake_quake_old/'>remake_quake_old</a>
+      <a class='node branch-remake-quake-old' href='../../branches/id_software/remake_quake_old/'>remake_quake_old</a>
   </foreignObject>
 </svg>
 </div>
