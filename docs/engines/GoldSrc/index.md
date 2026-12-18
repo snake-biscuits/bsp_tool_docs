@@ -8,10 +8,10 @@
 <path d="M 144 12 C 196 12, 212 60, 228 60"/>
 <path d="M 144 36 C 196 36, 212 60, 228 60"/>
   <foreignObject x='0' y='0' width='64' height='24'>
-      <a class='node branch-quake' href='../../id_software/quake/'>quake</a>
+      <a class='node branch-quake' href='../../branches/id_software/quake/'>quake</a>
   </foreignObject>
   <foreignObject x='0' y='24' width='64' height='24'>
-      <a class='node branch-quake2' href='../../id_software/quake2/'>quake2</a>
+      <a class='node branch-quake2' href='../../branches/id_software/quake2/'>quake2</a>
   </foreignObject>
   <foreignObject x='104' y='0' width='80' height='24'>
       <a class='node branch-goldsrc' href='../../branches/valve/goldsrc/'>goldsrc</a>
