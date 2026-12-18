@@ -24,6 +24,8 @@ Face -> SurfEdge -> Edge -> Vertex
 
 > TODO: embedded `.wad`
 
+> TODO: special asset names
+
 
 ## SurfEdges
 
