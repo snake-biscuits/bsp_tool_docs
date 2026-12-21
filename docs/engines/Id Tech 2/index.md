@@ -1,6 +1,6 @@
 # Id Tech 2 Engine
 
-Catch-all term for [Quake](../Quake/) & [Quake II](../Quake 2/) engines.
+Catch-all term for [Quake](../Quake/) & [Quake 2](../Quake 2/) engines.
 
 
 ## Engines
@@ -20,7 +20,7 @@ Catch-all term for [Quake](../Quake/) & [Quake II](../Quake 2/) engines.
       <a class="node engine-goldsrc" href="../GoldSrc/">GoldSrc</a>
     </foreignObject>
     <foreignObject x='96' y='24' width='72' height='24'>
-      <a class='node engine-quake2' href='../Quake 2/'>Quake II</a>
+      <a class='node engine-quake2' href='../Quake 2/'>Quake 2</a>
     </foreignObject>
     <foreignObject x='96' y='48' width='100' height='24'>
       <a class="node engine-rmq" href="../ReMakeQuake/">ReMakeQuake</a>
