@@ -1,5 +1,8 @@
 # Quake Engine
 
+A subset of [id Tech 2](../Id Tech 2/)
+
+
 ## Branches
 
 <div class="svg-wrapper">
@@ -38,3 +41,9 @@
 
 | Title | Release Date | Branch | Regions | Platforms |
 | :---- | :----------- | :----- | :------ | :-------- |
+
+
+## See Also
+
+ * VDC: [Quake](https://developer.valvesoftware.com/wiki/Quake)
+ * Wikipedia: [Quake Engine](https://en.wikipedia.org/wiki/Quake_engine)
