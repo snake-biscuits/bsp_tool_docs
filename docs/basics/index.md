@@ -2,7 +2,7 @@
 
 Broad introductions to `.bsp` files, their data & what **you** can do with it.
 
-We recommend you start with [`.bsp` Basics](bsp_basics.md)
+We recommend you start with [`.bsp` Basics](bsp.md)
 
 
 <!--
