@@ -1,6 +1,6 @@
 # IW Engine
 
-Catch-all for [Infinity's Ward's](../../branches/infinity_ward/) Call of Duty Engine
+Catch-all for [Infinity's Ward's](../../branches/infinity_ward/index.md) Call of Duty Engine
 
 
 ## Engines

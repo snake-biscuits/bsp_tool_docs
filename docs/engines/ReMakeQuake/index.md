@@ -1,6 +1,6 @@
 # ReMakeQuake Engine
 
-[Quake](../Quake/) Engine branch with raised lump limits
+[Quake](../Quake/index.md) Engine branch with raised lump limits
 
 
 ## Branches

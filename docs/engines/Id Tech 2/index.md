@@ -1,6 +1,6 @@
 # Id Tech 2 Engine
 
-Catch-all term for [Quake](../Quake/) & [Quake 2](../Quake 2/) engines.
+Catch-all term for [Quake](../Quake/index.md) & [Quake 2](../Quake 2/index.md) engines.
 
 
 ## Engines

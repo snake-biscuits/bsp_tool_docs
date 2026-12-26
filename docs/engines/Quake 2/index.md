@@ -1,6 +1,6 @@
 # Quake 2 Engine
 
-A subset of [id Tech 2](../Id Tech 2/)
+A subset of [id Tech 2](../Id Tech 2/index.md)
 
 
 ## Branches

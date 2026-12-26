@@ -1,6 +1,6 @@
 # Id Tech 3 Engine
 
-Also known as the [Quake 3](../../branches/id_software/quake3/) Engine
+Also known as the [Quake 3](../../branches/id_software/quake3/index.md) Engine
 
 
 ## Branches
