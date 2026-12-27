@@ -44,7 +44,7 @@ Brush.num_brush_sides (derived) is 6 + Brush.num_plane_offsets
 
 
 ## See Also
- * Basics: [Brushes](red-link) <!-- level design tools -->
+ * Basics: [Brushes](../../../../basics/brushes.md)
  * Quake 2 Engine: [Brushes](../../../Quake 2/systems/physics/brushes.md)
  * Source Engine: [Brushes](../../../Source/systems/physics/brushes.md)
  * VDC: [Brush](https://developer.valvesoftware.com/wiki/Brush)
