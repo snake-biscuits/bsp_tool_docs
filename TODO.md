@@ -106,3 +106,8 @@ generate `.csv` tables from `db` for:
    * need to automate a bunch of stuff
    * typst would be a cool SSG, but needs work
    * WikiText templates would be a lifesaver
+
+### Third-Party Tools
+ * Links to Guides & Manuals
+ * Tutorials (e.g. Xbox360 map compiling)
+ * Mapping / Modding Community DB
